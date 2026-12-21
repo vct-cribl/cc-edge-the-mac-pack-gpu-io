@@ -1,0 +1,26 @@
+[
+  {
+    "index": "mac_perf",
+    "datatype": "macos_macmon",
+    "sourcetype": "macos_macmon",
+    "cpu_temp_celsius": 42.1,
+    "gpu_temp_celsius": 38.4,
+    "ram_used_bytes": 51539607552,
+    "ram_total_bytes": 137438953472,
+    "gpu_freq_mhz": 900,
+    "gpu_scaled_ratio": 0.12,
+    "metadata": {
+      "version": "1.10.0",
+      "product": {
+        "name": "macOS",
+        "vendor_name": "Apple"
+      }
+    },
+    "device": {
+      "os": {
+        "name": "macOS",
+        "type_id": 300
+      }
+    }
+  }
+]

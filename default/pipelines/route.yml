@@ -1,0 +1,37 @@
+id: default
+groups: {}
+comments: []
+routes:
+  - id: macos-wired-memory
+    name: macOS wired memory (exec source)
+    final: true
+    disabled: false
+    pipeline: macos_wired_memory
+    description: "macOS wired memory against the GPU wired ceiling, from the exec source"
+    enableOutputExpression: false
+    targetContext: group
+    filter: "datatype=='macos_wired_memory'"
+    clones: []
+    output: __group
+  - id: macos-macmon
+    name: macOS macmon (exec source)
+    final: true
+    disabled: false
+    pipeline: macos_macmon
+    description: "macmon GPU frequency and utilization, per-rail power, temperatures, and RAM from the exec source"
+    enableOutputExpression: false
+    targetContext: group
+    filter: "datatype=='macos_macmon'"
+    clones: []
+    output: __group
+  - id: default
+    name: Default
+    final: true
+    disabled: false
+    pipeline: passthru
+    description: "Catch-all for events no other route matches."
+    enableOutputExpression: false
+    targetContext: group
+    filter: "true"
+    clones: []
+    output: __group

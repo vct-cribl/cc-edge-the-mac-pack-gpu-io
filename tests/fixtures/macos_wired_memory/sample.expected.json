@@ -1,0 +1,20 @@
+[
+  {
+    "index": "mac_perf",
+    "datatype": "macos_wired_memory",
+    "sourcetype": "macos_wired_memory",
+    "metadata": {
+      "version": "1.10.0",
+      "product": {
+        "name": "macOS",
+        "vendor_name": "Apple"
+      }
+    },
+    "device": {
+      "os": {
+        "name": "macOS",
+        "type_id": 300
+      }
+    }
+  }
+]

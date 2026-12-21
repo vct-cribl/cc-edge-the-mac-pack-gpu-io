@@ -1,0 +1,36 @@
+output: default
+streamtags: []
+groups: {}
+asyncFuncTimeout: 1000
+description: >-
+  Sets the event index and defaults sourcetype to datatype for wired-memory events.
+  Performance sampling, so the index is mac_perf.
+functions:
+  - id: comment
+    description: Documents the wired-memory pipeline's datatype, sourcetype, and index behavior.
+    filter: "true"
+    disabled: false
+    conf:
+      comment: Wired-memory events retain or default sourcetype from datatype and use the mac_perf index.
+  - id: eval
+    description: Sets the mac_perf index and defaults sourcetype to datatype for wired-memory events.
+    filter: "true"
+    disabled: false
+    conf:
+      add:
+        - name: index
+          value: "'mac_perf'"
+        - name: sourcetype
+          value: sourcetype || datatype
+  - id: eval
+    description: Adds OCSF 1.10.0 macOS and product metadata without overwriting existing values.
+    filter: "true"
+    disabled: false
+    conf:
+      add:
+        - name: metadata
+          value: >-
+            Object.assign({ version: '1.10.0' }, metadata, { product: Object.assign({ name: 'macOS', vendor_name: 'Apple' }, metadata && metadata.product) })
+        - name: device
+          value: >-
+            Object.assign({}, device, { os: Object.assign({ name: 'macOS', type_id: 300 }, device && device.os) })
