@@ -1,5 +1,2 @@
 # Cribl pack manifest.
 logo: ''
-# This pack ships no Sources. Exec Sources on the Edge Node set a datatype that
-# the pack's Routes match.
-inputs: {}
