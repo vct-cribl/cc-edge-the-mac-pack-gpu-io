@@ -1,0 +1,5 @@
+vct_index_metrics:
+  lib: custom
+  description: Index for macmon and wired memory events.
+  type: string
+  value: "'mac_perf'"

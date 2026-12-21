@@ -5,22 +5,30 @@ asyncFuncTimeout: 1000
 description: >-
   Sets the event index and defaults sourcetype to datatype for macmon events,
   flattens temperature, memory, and GPU fields, and publishes them as metrics.
-  Performance sampling, so the index is mac_perf.
+  The index comes from the vct_index_metrics Pack variable (default mac_perf).
 functions:
   - id: comment
     description: Documents the macmon pipeline's datatype, sourcetype, and index behavior.
     filter: "true"
     disabled: false
     conf:
-      comment: Macmon events retain or default sourcetype from datatype and use the mac_perf index.
+      comment: Macmon events retain or default sourcetype from datatype and use the vct_index_metrics index.
+  - id: serde
+    description: Reads the fields from the macmon JSON in _raw.
+    filter: "true"
+    disabled: false
+    conf:
+      mode: extract
+      type: json
+      srcField: _raw
   - id: eval
-    description: Sets the mac_perf index and defaults sourcetype to datatype for macmon events.
+    description: Sets the metrics index and defaults sourcetype to datatype for macmon events.
     filter: "true"
     disabled: false
     conf:
       add:
         - name: index
-          value: "'mac_perf'"
+          value: C.vars.vct_index_metrics
         - name: sourcetype
           value: sourcetype || datatype
   - id: eval

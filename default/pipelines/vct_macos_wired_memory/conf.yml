@@ -4,22 +4,22 @@ groups: {}
 asyncFuncTimeout: 1000
 description: >-
   Sets the event index and defaults sourcetype to datatype for wired-memory events.
-  Performance sampling, so the index is mac_perf.
+  The index comes from the vct_index_metrics Pack variable (default mac_perf).
 functions:
   - id: comment
     description: Documents the wired-memory pipeline's datatype, sourcetype, and index behavior.
     filter: "true"
     disabled: false
     conf:
-      comment: Wired-memory events retain or default sourcetype from datatype and use the mac_perf index.
+      comment: Wired-memory events retain or default sourcetype from datatype and use the vct_index_metrics index.
   - id: eval
-    description: Sets the mac_perf index and defaults sourcetype to datatype for wired-memory events.
+    description: Sets the metrics index and defaults sourcetype to datatype for wired-memory events.
     filter: "true"
     disabled: false
     conf:
       add:
         - name: index
-          value: "'mac_perf'"
+          value: C.vars.vct_index_metrics
         - name: sourcetype
           value: sourcetype || datatype
   - id: eval
