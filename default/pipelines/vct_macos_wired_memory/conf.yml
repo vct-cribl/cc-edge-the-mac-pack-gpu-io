@@ -23,7 +23,7 @@ functions:
         - name: sourcetype
           value: sourcetype || datatype
   - id: eval
-    description: Adds OCSF 1.10.0 macOS and product metadata without overwriting existing values.
+    description: Adds OCSF macOS and product metadata without overwriting existing values.
     filter: "true"
     disabled: false
     conf:
