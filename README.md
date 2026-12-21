@@ -5,9 +5,9 @@
 
 **Apple silicon GPU, power and memory telemetry for Cribl Edge.**
 
-This extension adds two Pipelines to a Cribl Edge Node on macOS. They shape
-GPU, power, temperature and wired memory samples from two Exec Sources that
-you create. It works beside [VisiCore - The Mac Pack][core].
+This extension adds two Sources to a Cribl Edge Node on macOS. They run plain
+commands that read GPU, power, temperature and wired memory values, and both
+ship turned off. It works beside [VisiCore - The Mac Pack][core].
 
 Exec Sources run commands, so this extension ships on GitHub only. It is
 not in the Cribl Packs Dispensary.
@@ -22,7 +22,6 @@ and want to watch GPU load, power draw, temperatures and wired memory.
 - Cribl Edge 4.16 or later on an Apple silicon Mac.
 - [macmon][macmon] installed for the macmon Source, for example with
   `brew install macmon`.
-- Permission to create Exec Sources on the Edge Node.
 
 ## Install
 
@@ -33,28 +32,26 @@ and want to watch GPU load, power draw, temperatures and wired memory.
 
 ## How to use
 
-1. Create an Exec Source for each command below, with the Source ID in the
-   table. Paste the command from the file in `default/exec/`.
-2. On each Source, add a field named `datatype` with the value in the table.
-3. Send the Sources to this Pack with QuickConnect or a Route.
-4. Commit, deploy, and check the events in a live capture.
+1. Open the Pack's **Sources** and turn on the ones you need.
+2. Commit and deploy.
+3. Open **Live Data** for each Source and check that events arrive.
 
-| Source ID | Command file | `datatype` | Suggested interval |
-| --- | --- | --- | --- |
-| `vct_in_macos_macmon` | `macos-macmon.cmd` | `macos_macmon` | 60 seconds |
-| `vct_in_macos_wired_memory` | `macos-wired-memory.cmd` | `macos_wired_memory` | 60 seconds |
+| Source | Command | Every |
+| --- | --- | --- |
+| `vct_in_macos_macmon` | `macmon pipe -s 1` | 60 s |
+| `vct_in_macos_wired_memory` | `vm_stat && sysctl iogpu.wired_limit_mb` | 60 s |
 
-The macmon command uses the path `/run/current-system/sw/bin/macmon`. Change
-it to where macmon is on your Mac, such as `/opt/homebrew/bin/macmon`.
+The macmon Source expects Homebrew's `/opt/homebrew/bin/macmon`. If macmon
+is elsewhere on your Mac, change the path in the Source's command.
 
 ## What you get
 
 | Pipeline | What it adds |
 | --- | --- |
 | `vct_macos_macmon` | GPU use, power per rail, temperatures and RAM, as metrics |
-| `vct_macos_wired_memory` | Wired memory, the GPU wired limit, and their ratio |
+| `vct_macos_wired_memory` | `wired_bytes`, `wired_ceiling_bytes` (the GPU limit) and `wired_ratio` |
 
-The wired memory ratio is 0 when the Mac has no GPU wired memory limit set.
+There is no `wired_ratio` when the Mac has no GPU wired memory limit set.
 
 ## Routes and fields
 

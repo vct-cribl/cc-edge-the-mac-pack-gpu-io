@@ -1,0 +1,31 @@
+inputs:
+  vct_in_macos_macmon:
+    type: exec
+    description: Collects GPU, power, temperature, and memory readings from macmon.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    command: /opt/homebrew/bin/macmon pipe -s 1
+    scheduleType: interval
+    interval: 60
+    retries: 3
+    metadata:
+      - name: datatype
+        value: "'macos_macmon'"
+  vct_in_macos_wired_memory:
+    type: exec
+    description: Collects memory page counts and the GPU wired memory limit.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    command: /usr/bin/vm_stat && /usr/sbin/sysctl iogpu.wired_limit_mb
+    scheduleType: interval
+    interval: 60
+    retries: 3
+    breakerRulesets:
+      - Cribl - Do Not Break Ruleset
+    metadata:
+      - name: datatype
+        value: "'macos_wired_memory'"

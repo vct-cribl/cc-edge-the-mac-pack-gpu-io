@@ -1,1 +1,14 @@
-[{"__inputId":"exec:vct_in_macos_wired_memory","datatype":"macos_wired_memory","_raw":"{\"wired_bytes\":1000,\"wired_ceiling_mb\":1024,\"wired_ceiling_bytes\":1073741824,\"wired_ratio\":0.0000,\"resident_bytes\":2000}","_time":1793190000}]
+[
+  {
+    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory",
+    "datatype": "macos_wired_memory",
+    "_raw": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                   837133.\nPages wired down:                             32768.\niogpu.wired_limit_mb: 1024\n",
+    "_time": 1793190000
+  },
+  {
+    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory",
+    "datatype": "macos_wired_memory",
+    "_raw": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                   837133.\nPages wired down:                             32768.\niogpu.wired_limit_mb: 0\n",
+    "_time": 1793190000
+  }
+]
