@@ -87,7 +87,7 @@ Full notes are on the [releases page][releases].
 
 The Pack ships one sample file for each Pipeline. Each event is a capture
 from its Source on a reference Mac, before any Pipeline. Only the host name,
-dates, and the `__metadata` field were changed.
+macmon path, dates, and the `__metadata` field were changed.
 
 ## Author
 
