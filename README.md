@@ -62,12 +62,12 @@ Each Route matches one `datatype` and sends events to the Pipeline with the
 same name. Every Pipeline sets these fields:
 
 - `sourcetype`: kept if the Source sets it, otherwise copied from `datatype`.
-- `index`: `mac_perf`.
+- `index`: the `vct_index_metrics` Pack variable, `mac_perf` by default.
 - `metadata.version`: `1.10.0`, the OCSF version.
 - `metadata.product`: `macOS` by `Apple`.
 - `device.os`: `macOS`, with OCSF type ID 300.
 
-Existing values are never overwritten.
+Existing values are never overwritten, except `index`.
 
 ## Permissions
 
@@ -88,8 +88,9 @@ Full notes are on the [releases page][releases].
 
 ## Sample events
 
-The Pack ships one sample file for each Pipeline, captured on a reference
-Mac. Every event is dated 2026-12-31.
+The Pack ships one sample file for each Pipeline. Each event is a capture
+from its Source on a reference Mac, before any Pipeline. Only the host name,
+dates, and the `__metadata` field were changed.
 
 ## Author
 
