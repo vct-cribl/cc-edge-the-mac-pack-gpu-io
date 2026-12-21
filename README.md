@@ -118,8 +118,8 @@ This pack is licensed under the [Apache License 2.0][license].
 [repo]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io
 [releases]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/releases
 [slack]: https://cribl-community.slack.com
-[badge-ci]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/actions/workflows/ci-gate.yml/badge.svg?branch=main
-[ci]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/actions/workflows/ci-gate.yml
+[badge-ci]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/actions/workflows/pr-checks.yml/badge.svg?branch=main
+[ci]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/actions/workflows/pr-checks.yml
 [badge-release]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/actions/workflows/release.yml/badge.svg
 [release-wf]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/actions/workflows/release.yml
 [badge-latest]: https://img.shields.io/github/v/release/vct-cribl/cc-edge-the-mac-pack-gpu-io
