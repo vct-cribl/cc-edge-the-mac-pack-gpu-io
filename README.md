@@ -19,7 +19,8 @@ and want to watch GPU load, power draw, temperatures and wired memory.
 
 ## Before you install
 
-- Cribl Edge 4.16 or later on an Apple silicon Mac.
+- Cribl Edge on an Apple silicon Mac. The minimum version is
+  `minLogStreamVersion` in [package.json](package.json).
 - [macmon][macmon] installed for the macmon Source, for example with
   `brew install macmon`.
 
@@ -60,7 +61,7 @@ Pipeline sets these fields:
 
 - `sourcetype`: kept if the Source sets it, otherwise copied from `datatype`.
 - `index`: the `vct_index_metrics` Pack variable, `mac_perf` by default.
-- `metadata.version`: `1.10.0`, the OCSF version.
+- `metadata.version`: the OCSF version.
 - `metadata.product`: `macOS` by `Apple`.
 - `device.os`: `macOS`, with OCSF type ID 300.
 
