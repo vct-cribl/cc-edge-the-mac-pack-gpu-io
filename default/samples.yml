@@ -1,10 +1,10 @@
-macos_macmon:
-  id: macos_macmon
-  sampleName: macos_macmon.json
+vct_macos_macmon:
+  id: vct_macos_macmon
+  sampleName: vct_macos_macmon.json
   description: macmon output from a reference Mac.
   numEvents: 10
-macos_wired_memory:
-  id: macos_wired_memory
-  sampleName: macos_wired_memory.json
+vct_macos_wired_memory:
+  id: vct_macos_wired_memory
+  sampleName: vct_macos_wired_memory.json
   description: Wired memory output from a reference Mac.
   numEvents: 10

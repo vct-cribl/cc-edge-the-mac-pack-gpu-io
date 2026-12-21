@@ -33,16 +33,16 @@ and want to watch GPU load, power draw, temperatures and wired memory.
 
 ## How to use
 
-1. Create an Exec Source for each command below. Paste the command from the
-   file in `default/exec/`.
+1. Create an Exec Source for each command below, with the Source ID in the
+   table. Paste the command from the file in `default/exec/`.
 2. On each Source, add a field named `datatype` with the value in the table.
 3. Send the Sources to this Pack with QuickConnect or a Route.
 4. Commit, deploy, and check the events in a live capture.
 
-| Source | Command file | `datatype` | Suggested interval |
+| Source ID | Command file | `datatype` | Suggested interval |
 | --- | --- | --- | --- |
-| macmon | `macos-macmon.cmd` | `macos_macmon` | 60 seconds |
-| Wired memory | `macos-wired-memory.cmd` | `macos_wired_memory` | 60 seconds |
+| `vct_in_macos_macmon` | `macos-macmon.cmd` | `macos_macmon` | 60 seconds |
+| `vct_in_macos_wired_memory` | `macos-wired-memory.cmd` | `macos_wired_memory` | 60 seconds |
 
 The macmon command uses the path `/run/current-system/sw/bin/macmon`. Change
 it to where macmon is on your Mac, such as `/opt/homebrew/bin/macmon`.
@@ -51,8 +51,8 @@ it to where macmon is on your Mac, such as `/opt/homebrew/bin/macmon`.
 
 | Pipeline | What it adds |
 | --- | --- |
-| `macos_macmon` | GPU use, power per rail, temperatures and RAM, as metrics |
-| `macos_wired_memory` | Wired memory, the GPU wired limit, and their ratio |
+| `vct_macos_macmon` | GPU use, power per rail, temperatures and RAM, as metrics |
+| `vct_macos_wired_memory` | Wired memory, the GPU wired limit, and their ratio |
 
 The wired memory ratio is 0 when the Mac has no GPU wired memory limit set.
 
