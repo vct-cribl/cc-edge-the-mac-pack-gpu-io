@@ -121,16 +121,16 @@ issue or pull request in the [GitHub repository][repo], or connect with
 
 This pack is licensed under the [Apache License 2.0][license].
 
-[core]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io
+[core]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-io
 [macmon]: https://github.com/vladkens/macmon
-[repo]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io
-[releases]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/releases
+[repo]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io
+[releases]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io/releases
 [slack]: https://cribl-community.slack.com
-[badge-ci]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/actions/workflows/pr-checks.yml/badge.svg?branch=main
-[ci]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/actions/workflows/pr-checks.yml
-[badge-release]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/actions/workflows/release.yml/badge.svg
-[release-wf]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/actions/workflows/release.yml
-[badge-latest]: https://img.shields.io/github/v/release/vct-cribl/cc-edge-the-mac-pack-gpu-io
-[latest]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/releases/latest
-[badge-license]: https://img.shields.io/github/license/vct-cribl/cc-edge-the-mac-pack-gpu-io
-[license]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/blob/main/LICENSE
+[badge-ci]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io/actions/workflows/pr-checks.yml/badge.svg?branch=main
+[ci]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io/actions/workflows/pr-checks.yml
+[badge-release]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io/actions/workflows/release.yml/badge.svg
+[release-wf]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io/actions/workflows/release.yml
+[badge-latest]: https://img.shields.io/github/v/release/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io
+[latest]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io/releases/latest
+[badge-license]: https://img.shields.io/github/license/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io
+[license]: https://github.com/vct-cribl/vct-visicore-edge-the-mac-pack-gpu-io/blob/main/LICENSE

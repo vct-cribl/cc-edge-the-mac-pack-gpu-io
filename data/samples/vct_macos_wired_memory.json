@@ -16,7 +16,7 @@
     "__timestampExtracted": false,
     "cribl_breaker": "Cribl - Do Not Break Ruleset:noBreak1MB",
     "datatype": "macos_wired_memory",
-    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
+    "__inputId": "exec:vct-visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
   },
   {
     "__criblEventType": "event",
@@ -35,7 +35,7 @@
     "__timestampExtracted": false,
     "cribl_breaker": "Cribl - Do Not Break Ruleset:noBreak1MB",
     "datatype": "macos_wired_memory",
-    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
+    "__inputId": "exec:vct-visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
   },
   {
     "__criblEventType": "event",
@@ -54,7 +54,7 @@
     "__timestampExtracted": false,
     "cribl_breaker": "Cribl - Do Not Break Ruleset:noBreak1MB",
     "datatype": "macos_wired_memory",
-    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
+    "__inputId": "exec:vct-visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
   },
   {
     "__criblEventType": "event",
@@ -73,7 +73,7 @@
     "__timestampExtracted": false,
     "cribl_breaker": "Cribl - Do Not Break Ruleset:noBreak1MB",
     "datatype": "macos_wired_memory",
-    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
+    "__inputId": "exec:vct-visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
   },
   {
     "__criblEventType": "event",
@@ -92,7 +92,7 @@
     "__timestampExtracted": false,
     "cribl_breaker": "Cribl - Do Not Break Ruleset:noBreak1MB",
     "datatype": "macos_wired_memory",
-    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
+    "__inputId": "exec:vct-visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
   },
   {
     "__criblEventType": "event",
@@ -111,7 +111,7 @@
     "__timestampExtracted": false,
     "cribl_breaker": "Cribl - Do Not Break Ruleset:noBreak1MB",
     "datatype": "macos_wired_memory",
-    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
+    "__inputId": "exec:vct-visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
   },
   {
     "__criblEventType": "event",
@@ -130,7 +130,7 @@
     "__timestampExtracted": false,
     "cribl_breaker": "Cribl - Do Not Break Ruleset:noBreak1MB",
     "datatype": "macos_wired_memory",
-    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
+    "__inputId": "exec:vct-visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
   },
   {
     "__criblEventType": "event",
@@ -149,7 +149,7 @@
     "__timestampExtracted": false,
     "cribl_breaker": "Cribl - Do Not Break Ruleset:noBreak1MB",
     "datatype": "macos_wired_memory",
-    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
+    "__inputId": "exec:vct-visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
   },
   {
     "__criblEventType": "event",
@@ -168,7 +168,7 @@
     "__timestampExtracted": false,
     "cribl_breaker": "Cribl - Do Not Break Ruleset:noBreak1MB",
     "datatype": "macos_wired_memory",
-    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
+    "__inputId": "exec:vct-visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
   },
   {
     "__criblEventType": "event",
@@ -187,6 +187,6 @@
     "__timestampExtracted": false,
     "cribl_breaker": "Cribl - Do Not Break Ruleset:noBreak1MB",
     "datatype": "macos_wired_memory",
-    "__inputId": "exec:visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
+    "__inputId": "exec:vct-visicore-edge-the-mac-pack-gpu-io.vct_in_macos_wired_memory"
   }
 ]
