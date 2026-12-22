@@ -113,7 +113,7 @@ issue or pull request in the [GitHub repository][repo], or connect with
 
 This pack is licensed under the [Apache License 2.0][license].
 
-[core]: https://github.com/jpe-cribl/cc-edge-the-mac-pack-io
+[core]: https://github.com/vct-cribl/cc-edge-the-mac-pack-io
 [macmon]: https://github.com/vladkens/macmon
 [repo]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io
 [releases]: https://github.com/vct-cribl/cc-edge-the-mac-pack-gpu-io/releases
