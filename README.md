@@ -47,10 +47,10 @@ is elsewhere on your Mac, change the path in the Source's command.
 
 ## What you get
 
-| Pipeline | What it adds |
+| Pipeline | Each event holds |
 | --- | --- |
-| `vct_macos_macmon` | GPU use, power per rail, temperatures and RAM, as metrics |
-| `vct_macos_wired_memory` | `wired_bytes`, `wired_ceiling_bytes` (the GPU limit) and `wired_ratio` |
+| `vct_macos_macmon` | macmon's JSON: GPU use, power per rail, temperatures and RAM |
+| `vct_macos_wired_memory` | The command's text, plus `wired_bytes`, `wired_ceiling_bytes` (the GPU limit) and `wired_ratio` |
 
 There is no `wired_ratio` when the Mac has no GPU wired memory limit set.
 
@@ -60,7 +60,8 @@ Each Route and Pipeline is named `vct_` plus the `datatype` it handles. Every
 Pipeline sets these fields:
 
 - `sourcetype`: kept if the Source sets it, otherwise copied from `datatype`.
-- `index`: the `vct_index_metrics` Pack variable, `mac_perf` by default.
+- `index`: the `vct_index_metrics` Pack variable, `mac_perf` by default. In
+  Splunk, use an events index.
 - `metadata.version`: the OCSF version.
 - `metadata.product`: `macOS` by `Apple`.
 - `device.os`: `macOS`, with OCSF type ID 300.
