@@ -1,4 +1,4 @@
-vct_index_metrics:
+vct_index_performance:
   lib: custom
   description: Index for macmon and wired memory events.
   type: string

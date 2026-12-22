@@ -60,8 +60,8 @@ Each Route and Pipeline is named `vct_` plus the `datatype` it handles. Every
 Pipeline sets these fields:
 
 - `sourcetype`: kept if the Source sets it, otherwise copied from `datatype`.
-- `index`: the `vct_index_metrics` Pack variable, `mac_perf` by default. In
-  Splunk, use an events index.
+- `index`: the `vct_index_performance` Pack variable, `mac_perf` by default.
+  In Splunk, use an events index.
 - `metadata.version`: the OCSF version.
 - `metadata.product`: `macOS` by `Apple`.
 - `device.os`: `macOS`, with OCSF type ID 300.

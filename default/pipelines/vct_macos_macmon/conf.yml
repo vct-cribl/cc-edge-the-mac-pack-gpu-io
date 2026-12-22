@@ -4,22 +4,22 @@ groups: {}
 asyncFuncTimeout: 1000
 description: >-
   Sets the event index and defaults sourcetype to datatype for macmon events.
-  The index comes from the vct_index_metrics Pack variable (default mac_perf).
+  The index comes from the vct_index_performance Pack variable (default mac_perf).
 functions:
   - id: comment
     description: Documents the macmon pipeline's datatype, sourcetype, and index behavior.
     filter: "true"
     disabled: false
     conf:
-      comment: Macmon events retain or default sourcetype from datatype and use the vct_index_metrics index.
+      comment: Macmon events retain or default sourcetype from datatype and use the vct_index_performance index.
   - id: eval
-    description: Sets the metrics index and defaults sourcetype to datatype for macmon events.
+    description: Sets the index and defaults sourcetype to datatype for macmon events.
     filter: "true"
     disabled: false
     conf:
       add:
         - name: index
-          value: C.vars.vct_index_metrics
+          value: C.vars.vct_index_performance
         - name: sourcetype
           value: sourcetype || datatype
   - id: eval
