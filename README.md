@@ -88,6 +88,7 @@ The commands read system counters and need no extra macOS permissions.
 
 | Version | Changes |
 | --- | --- |
+| 0.1.1 | Listed the authors. |
 | 0.1.0 | First release. macmon and wired memory moved from Power. |
 
 Full notes are on the [releases page][releases].
@@ -98,9 +99,10 @@ The Pack ships one sample file for each Pipeline. Each event is a capture
 from its Source on a reference Mac, before any Pipeline. Only the host name,
 macmon path, dates, and the `__metadata` field were changed.
 
-## Author
+## Authors
 
-VisiCore Tech - <CriblPacks@VisiCoreTech.com>
+- Jacob P Evans - <jevans@visicoretech.com>
+- VisiCore Tech - <CriblPacks@VisiCoreTech.com>
 
 ## Support
 
