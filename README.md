@@ -9,8 +9,7 @@ This extension adds two Sources to a Cribl Edge Node on macOS. They run plain
 commands that read GPU, power, temperature and wired memory values, and both
 ship turned off. It works beside [VisiCore - The Mac Pack][core].
 
-Exec Sources run commands, so this extension ships on GitHub only. It is
-not in the Cribl Packs Dispensary.
+Exec Sources run commands, so this extension ships on GitHub only.
 
 ## Who should use it
 
@@ -19,17 +18,25 @@ and want to watch GPU load, power draw, temperatures and wired memory.
 
 ## Before you install
 
-- Cribl Edge on an Apple silicon Mac. The minimum version is
+- Run Cribl Edge on an Apple silicon Mac. The minimum version is
   `minLogStreamVersion` in [package.json](package.json).
-- [macmon][macmon] installed for the macmon Source, for example with
+- Install [macmon][macmon] for the macmon Source, for example with
   `brew install macmon`.
+- Decide where the events go. The Pack has Sources and Routes, but no
+  Destination. Its Routes send events on to your Fleet's own Routes, or to
+  the global Routes on a single Edge Node. Events that match none of your
+  Routes go to your default Destination.
 
 ## Install
 
-1. Download the latest `.crbl` file from the [releases page][latest].
-2. In Cribl Edge, open **Processing → Packs**, select **Add Pack**, then
-   **Import from file**, and choose the file.
+1. On a single Edge Node, open **Processing > Packs**. In a Fleet, open
+   **More > Packs**.
+2. Select **Add Pack**, then **Import from File**. Upload the `.crbl` file
+   from the [latest release][latest].
 3. Commit and deploy.
+
+Do not add this Pack as a Pipeline in the global Routes table. Its Sources
+already send events through the Pack's own Routes.
 
 ## How to use
 
