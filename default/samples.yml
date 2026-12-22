@@ -1,0 +1,10 @@
+vct_macos_macmon:
+  id: vct_macos_macmon
+  sampleName: vct_macos_macmon.json
+  description: macmon output from a reference Mac.
+  numEvents: 10
+vct_macos_wired_memory:
+  id: vct_macos_wired_memory
+  sampleName: vct_macos_wired_memory.json
+  description: Wired memory output from a reference Mac.
+  numEvents: 10

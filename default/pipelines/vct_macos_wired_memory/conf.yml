@@ -1,0 +1,58 @@
+output: default
+streamtags: []
+groups: {}
+asyncFuncTimeout: 1000
+description: >-
+  Sets the event index and defaults sourcetype to datatype for wired-memory events.
+  The index comes from the vct_index_performance Pack variable (default mac_perf).
+functions:
+  - id: comment
+    description: Documents the wired-memory pipeline's datatype, sourcetype, and index behavior.
+    filter: "true"
+    disabled: false
+    conf:
+      comment: Wired-memory events retain or default sourcetype from datatype and use the vct_index_performance index.
+  - id: eval
+    description: Sets the index and defaults sourcetype to datatype for wired-memory events.
+    filter: "true"
+    disabled: false
+    conf:
+      add:
+        - name: index
+          value: C.vars.vct_index_performance
+        - name: sourcetype
+          value: sourcetype || datatype
+  - id: eval
+    description: Adds OCSF macOS and product metadata without overwriting existing values.
+    filter: "true"
+    disabled: false
+    conf:
+      add:
+        - name: metadata
+          value: >-
+            Object.assign({ version: '1.10.0' }, metadata, { product: Object.assign({ name: 'macOS', vendor_name: 'Apple' }, metadata && metadata.product) })
+        - name: device
+          value: >-
+            Object.assign({}, device, { os: Object.assign({ name: 'macOS', type_id: 300 }, device && device.os) })
+  - id: regex_extract
+    description: Reads the page size, wired pages, and GPU wired limit.
+    filter: "true"
+    disabled: false
+    conf:
+      source: _raw
+      regex: /page size of (?<__page_size>\d+)/
+      regexList:
+        - regex: '/Pages wired down: +(?<__wired_pages>\d+)/'
+        - regex: '/iogpu\.wired_limit_mb: (?<__wired_limit_mb>\d+)/'
+  - id: eval
+    description: Converts the readings to bytes and compares them. A limit of 0 means none is set.
+    filter: "true"
+    disabled: false
+    conf:
+      add:
+        - name: wired_bytes
+          value: __wired_pages * __page_size
+        - name: wired_ceiling_bytes
+          value: __wired_limit_mb * 1024 * 1024
+        - name: wired_ratio
+          value: "wired_ceiling_bytes > 0 ? wired_bytes / wired_ceiling_bytes : undefined"
