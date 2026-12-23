@@ -9,7 +9,8 @@ functions:
     filter: "true"
     disabled: false
     conf:
-      comment: Adds OCSF macOS metadata to macmon events.
+      comment: >-
+        Handles GPU, power, temperature, and memory readings from macmon. Adds the OCSF version, product, and operating system without replacing existing values. Optionally sets the Splunk sourcetype and index. The JSON in _raw stays as collected.
   - id: eval
     description: Adds OCSF macOS and product metadata without overwriting existing values.
     filter: "true"
