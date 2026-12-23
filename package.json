@@ -1,20 +1,24 @@
 {
   "name": "vct-visicore-edge-the-mac-pack-gpu-io",
-  "version": "0.2.0",
+  "version": "0.8.4",
   "minLogStreamVersion": "4.16.0",
-  "author": "VisiCore Tech - CriblPacks@VisiCoreTech.com",
-  "description": "Cribl Edge pack for Apple silicon GPU, power, temperature and wired memory telemetry from macmon and macOS.",
+  "author": "Jacob Evans - VisiCore Tech",
+  "description": "Collects GPU, power, temperature, and memory readings from Apple silicon Macs with Cribl Edge.",
   "displayName": "VisiCore - The Mac Pack Extension (GPU)",
   "tags": {
     "streamtags": [
+      "vct",
       "macos",
       "gpu",
       "perf",
       "monitoring"
     ],
     "dataType": [
-      "metrics",
       "logs"
+    ],
+    "useCase": [
+      "routing",
+      "enrichment"
     ]
   },
   "exports": []

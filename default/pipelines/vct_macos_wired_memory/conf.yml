@@ -9,7 +9,8 @@ functions:
     filter: "true"
     disabled: false
     conf:
-      comment: Adds OCSF macOS metadata to wired memory events and compares wired memory with the GPU limit.
+      comment: >-
+        Handles memory page counts and the GPU memory limit. Reads the page size, wired pages, and limit from _raw, converts them to bytes, and compares them. Adds the OCSF version, product, and operating system without replacing existing values. Optionally sets the Splunk sourcetype and index. The report in _raw stays as collected.
   - id: eval
     description: Adds OCSF macOS and product metadata without overwriting existing values.
     filter: "true"
