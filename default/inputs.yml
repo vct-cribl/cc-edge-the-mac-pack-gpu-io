@@ -12,7 +12,7 @@ inputs:
     retries: 3
     metadata:
       - name: datatype
-        value: "'macos_macmon'"
+        value: C.vars.vct_datatype_macos_macmon
   vct_in_macos_wired_memory:
     type: exec
     description: Collects memory page counts and the GPU wired memory limit.
@@ -28,4 +28,4 @@ inputs:
       - Cribl - Do Not Break Ruleset
     metadata:
       - name: datatype
-        value: "'macos_wired_memory'"
+        value: C.vars.vct_datatype_macos_wired_memory

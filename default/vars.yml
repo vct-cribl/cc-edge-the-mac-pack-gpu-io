@@ -1,5 +1,20 @@
+vct_datatype_macos_macmon:
+  lib: custom
+  description: The datatype of the macmon events. Change it to any name you like.
+  type: string
+  value: "'macos_macmon'"
+vct_datatype_macos_wired_memory:
+  lib: custom
+  description: The datatype of the wired memory events. Change it to any name you like.
+  type: string
+  value: "'macos_wired_memory'"
+vct_enable_splunk_fields:
+  lib: custom
+  description: For Splunk only. Set to true to add sourcetype (copied from datatype) and index.
+  type: boolean
+  value: "false"
 vct_index_performance:
   lib: custom
-  description: Index for macmon and wired memory events.
+  description: For Splunk only. The index for macmon and wired memory events.
   type: string
   value: "'mac_perf'"

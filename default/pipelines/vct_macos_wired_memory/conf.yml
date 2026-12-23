@@ -2,26 +2,14 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: >-
-  Sets the event index and defaults sourcetype to datatype for wired-memory events.
-  The index comes from the vct_index_performance Pack variable (default mac_perf).
+description: Adds OCSF macOS metadata to wired memory events and compares wired memory with the GPU limit.
 functions:
   - id: comment
-    description: Documents the wired-memory pipeline's datatype, sourcetype, and index behavior.
+    description: Adds OCSF macOS metadata to wired memory events and compares wired memory with the GPU limit.
     filter: "true"
     disabled: false
     conf:
-      comment: Wired-memory events retain or default sourcetype from datatype and use the vct_index_performance index.
-  - id: eval
-    description: Sets the index and defaults sourcetype to datatype for wired-memory events.
-    filter: "true"
-    disabled: false
-    conf:
-      add:
-        - name: index
-          value: C.vars.vct_index_performance
-        - name: sourcetype
-          value: sourcetype || datatype
+      comment: Adds OCSF macOS metadata to wired memory events and compares wired memory with the GPU limit.
   - id: eval
     description: Adds OCSF macOS and product metadata without overwriting existing values.
     filter: "true"
@@ -56,3 +44,13 @@ functions:
           value: __wired_limit_mb * 1024 * 1024
         - name: wired_ratio
           value: "wired_ceiling_bytes > 0 ? wired_bytes / wired_ceiling_bytes : undefined"
+  - id: eval
+    description: Sets sourcetype and index for Splunk. Off unless vct_enable_splunk_fields is true.
+    filter: C.vars.vct_enable_splunk_fields
+    disabled: false
+    conf:
+      add:
+        - name: sourcetype
+          value: datatype
+        - name: index
+          value: C.vars.vct_index_performance

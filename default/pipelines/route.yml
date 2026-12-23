@@ -10,7 +10,7 @@ routes:
     description: "macOS wired memory against the GPU wired ceiling, from the exec source"
     enableOutputExpression: false
     targetContext: group
-    filter: "datatype=='macos_wired_memory'"
+    filter: datatype==C.vars.vct_datatype_macos_wired_memory
     clones: []
     output: __group
   - id: vct_macos_macmon
@@ -21,7 +21,7 @@ routes:
     description: "macmon GPU frequency and utilization, per-rail power, temperatures, and RAM from the exec source"
     enableOutputExpression: false
     targetContext: group
-    filter: "datatype=='macos_macmon'"
+    filter: datatype==C.vars.vct_datatype_macos_macmon
     clones: []
     output: __group
   - id: default

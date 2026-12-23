@@ -1,8 +1,6 @@
 [
   {
-    "index": "mac_perf",
     "datatype": "macos_wired_memory",
-    "sourcetype": "macos_wired_memory",
     "wired_bytes": 536870912,
     "wired_ceiling_bytes": 1073741824,
     "wired_ratio": 0.5,
@@ -21,9 +19,7 @@
     }
   },
   {
-    "index": "mac_perf",
     "datatype": "macos_wired_memory",
-    "sourcetype": "macos_wired_memory",
     "wired_bytes": 536870912,
     "wired_ceiling_bytes": 0,
     "metadata": {

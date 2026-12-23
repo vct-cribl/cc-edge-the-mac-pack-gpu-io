@@ -1,8 +1,6 @@
 [
   {
-    "index": "mac_perf",
     "datatype": "macos_macmon",
-    "sourcetype": "macos_macmon",
     "metadata": {
       "version": "1.10.0",
       "product": {
