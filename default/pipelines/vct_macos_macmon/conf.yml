@@ -2,26 +2,14 @@ output: default
 streamtags: []
 groups: {}
 asyncFuncTimeout: 1000
-description: >-
-  Sets the event index and defaults sourcetype to datatype for macmon events.
-  The index comes from the vct_index_performance Pack variable (default mac_perf).
+description: Adds OCSF macOS metadata to macmon events.
 functions:
   - id: comment
-    description: Documents the macmon pipeline's datatype, sourcetype, and index behavior.
+    description: Adds OCSF macOS metadata to macmon events.
     filter: "true"
     disabled: false
     conf:
-      comment: Macmon events retain or default sourcetype from datatype and use the vct_index_performance index.
-  - id: eval
-    description: Sets the index and defaults sourcetype to datatype for macmon events.
-    filter: "true"
-    disabled: false
-    conf:
-      add:
-        - name: index
-          value: C.vars.vct_index_performance
-        - name: sourcetype
-          value: sourcetype || datatype
+      comment: Adds OCSF macOS metadata to macmon events.
   - id: eval
     description: Adds OCSF macOS and product metadata without overwriting existing values.
     filter: "true"
@@ -34,3 +22,13 @@ functions:
         - name: device
           value: >-
             Object.assign({}, device, { os: Object.assign({ name: 'macOS', type_id: 300 }, device && device.os) })
+  - id: eval
+    description: Sets sourcetype and index for Splunk. Off unless vct_enable_splunk_fields is true.
+    filter: C.vars.vct_enable_splunk_fields
+    disabled: false
+    conf:
+      add:
+        - name: sourcetype
+          value: datatype
+        - name: index
+          value: C.vars.vct_index_performance
