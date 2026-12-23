@@ -30,7 +30,7 @@ Destination.
 
 ## Sources
 
-| Source | Command | Runs by default |
+| Source | Command | Default interval |
 | --- | --- | --- |
 | `vct_in_macos_macmon` | `macmon pipe -s 1` | Every 60 seconds |
 | `vct_in_macos_wired_memory` | `vm_stat && sysctl iogpu.wired_limit_mb` | Every 60 seconds |
