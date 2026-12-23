@@ -61,6 +61,9 @@ Every Source sets a `datatype`, and the Pack's Routes use it. To use your own
 names, change the `vct_datatype_…` values under **Knowledge > Variables**. The
 Routes follow.
 
+All events also get standard [OCSF][ocsf] fields for the product and operating
+system.
+
 ### If you use Splunk
 
 Splunk stores events in an `index` and labels them with a `sourcetype`. The
@@ -105,6 +108,7 @@ This Pack uses the following license: [Apache 2.0][license].
 [core]: https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-io
 [macmon]: https://github.com/vladkens/macmon
 [power]: https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-power-io
+[ocsf]: https://schema.ocsf.io/
 [queue]: https://docs.cribl.io/edge/persistent-queues-destinations/
 [repo]: https://github.com/VisiCore/vct-visicore-edge-the-mac-pack-gpu-io
 [upgrade]: https://docs.cribl.io/edge/packs/#upgrading
